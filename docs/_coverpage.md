@@ -2,11 +2,9 @@
 
 ![VSCP logo](./images/logo_400.png)
 
-# The VSCP Wors Toolbox
+# VSCP tcp/ip link protocol demo on Raspberry Pi Pico with Wiznet W5100S
 
-**VARNING**
-
-This documentation is for the next major version (0.0.0) of the VSCP Works Toolbox (vscp-works-qt).
+This is a demo of the VSCP tcp/ip link protocol on a Raspberry Pi Pico with a Wiznet W5100S Ethernet board.
 
 ---
 
